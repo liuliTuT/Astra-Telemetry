@@ -2,7 +2,7 @@
 
 # Astra Telemetry ｜星轨实验室
 
-我在 Magione 练习开 Cayman GT4 Clubsport 时，常常觉得大直道之后的连续弯很难跑好。看着终点的圈速，我却不知道具体是哪里出了问题
+我在 Magione 练习开 Cayman GT4 Clubsport 时，常常觉得大直道之后的连续弯很难跑好。看着终点的圈速，我却不知道具体是哪里出了问题。
 我做 Astra Telemetry，最想解决的就是这个问题。把两圈放到同一个赛道位置，看看当时的车速、刹车和油门，让下一圈能开出更好的圈速。
 
 [爱发电 · 支持星轨实验室](https://afdian.com/a/liuliTuT) · [版本发布](https://github.com/liuliTuT/Astra-Telemetry/releases) · [反馈问题](https://github.com/liuliTuT/Astra-Telemetry/issues)
