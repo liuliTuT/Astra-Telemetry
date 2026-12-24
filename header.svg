@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<defs>
+<linearGradient id="night"><stop stop-color="#090f1e"/><stop offset="1" stop-color="#19264b"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" fill="none" stroke="#94acff" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1200" height="300" fill="url(#night)"/>
+<rect x="744" width="456" height="300" fill="url(#grid)"/>
+<path d="M60 213L155 82H187L199 133L171 145L164 115L95 213ZM206 162L219 213H186L179 179Z" fill="#c5d4ff"/>
+<path d="M114 199L143 160L214 139Z" fill="#fff"/>
+<path d="M226 105L229 121L244 126L227 130L220 146L219 130L204 126L220 121Z" fill="#ad98ff"/>
+<g font-family="Arial,sans-serif"><text x="288" y="89" fill="#afbcf5" font-size="19" letter-spacing="5">ASTRA LAB  /  0.2 PREVIEW</text>
+<text x="284" y="169" fill="#f4f7ff" font-size="60" font-weight="bold">Astra Telemetry</text>
+<text x="288" y="219" font-size="23" fill="#c7d0e9">Driven by passion. Guided by data.</text></g>
+<g fill="none" stroke-width="4"><path stroke="#a990ff" d="M744 132L841 104Q860 99 873 130L911 211Q929 244 966 204L1067 97Q1088 78 1105 81L1200 62"/><path stroke="#c7deff" d="M744 122L862 90Q881 87 889 107L928 187Q943 217 979 176L1069 83Q1086 67 1107 65L1200 49"/></g>
+<path d="M960 0V300" stroke="#edf2ff" stroke-dasharray="3 6" opacity=".6"/>
+<circle cx="960" cy="194" r="7" fill="#eef3ff"/></svg>
