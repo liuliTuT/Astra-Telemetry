@@ -1,4 +1,4 @@
-![Astra Telemetry · Astra Lab](assets/header.svg)
+![Astra Telemetry · Astra Lab](header.svg)
 
 # Astra Telemetry ｜星轨实验室
 
@@ -9,11 +9,11 @@
 
 ## 用两圈找到差异
 
-![双圈对比界面，使用内置模拟数据](assets/view2.png)
+![双圈对比界面，使用内置模拟数据](view2.png)
 1. 在历史记录里选一圈作为 A，再选同车、同赛道布局的参考圈 B。
 2. 在双圈对比页移动鼠标。累计时间差为正，表示到这个位置时 A 比 B 慢。
 3. 找到差距开始扩大的区域，对照两圈的踏板曲线和速度。比如 A 更早松油，可以在下一圈观察这个动作是否重复出现。
-![赛道地图，使用内置模拟数据](assets/view3.png)
+![赛道地图，使用内置模拟数据](view3.png)
 两张图均来自 Windows 预览版的内置模拟回放。
 
 ## 当前进度
